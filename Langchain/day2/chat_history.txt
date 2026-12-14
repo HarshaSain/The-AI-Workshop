@@ -1,0 +1,4 @@
+Human: Hi, I need help with my refund.
+AI: Sure, I can help you with that.
+Human: I requested a refund yesterday.
+AI: Your refund is being processed.
