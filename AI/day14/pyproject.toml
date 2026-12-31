@@ -1,0 +1,19 @@
+[project]
+name = "day14"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Harsha Sain", email = "harshahere02@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "qdrant-client>=1.20.1",
+]
+
+[project.scripts]
+day14 = "day14:main"
+
+[build-system]
+requires = ["uv_build>=0.13.13,<0.14.0"]
+build-backend = "uv_build"
